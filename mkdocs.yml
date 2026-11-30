@@ -1,0 +1,24 @@
+site_name: Commerce & Logistics Platform
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Architecture:
+      - Overview: architecture/overview.md
+  - Inventory:
+      - Overview: inventory/overview.md
+      - Data Model: inventory/data-model.md
+      - Concurrency: inventory/concurrency.md
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

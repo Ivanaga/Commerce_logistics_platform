@@ -40,3 +40,16 @@ backend/src/main/resources/application-local.properties
 
 # Docker / local runtime
 docker-data/
+
+# Python virtual environments
+.venv/
+.venv-docs/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# MkDocs build output
+site/
